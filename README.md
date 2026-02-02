@@ -1,2 +1,2 @@
 # git_jit
-hello jit i am attending the github session 
+# hello jit i am attending the github session 
